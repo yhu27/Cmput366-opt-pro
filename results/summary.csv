@@ -1,0 +1,4 @@
+Method,Nodes Expanded,Runtime (ms),Success Rate,Avg Path Length
+Uniform Search,227.6,1.4583649870473891,85.0,48.76470588235294
+Single Model (Distance),90.6,0.769335008226335,85.0,44.88235294117647
+Combined Models,131.5,2.451340004336089,85.0,45.705882352941174
